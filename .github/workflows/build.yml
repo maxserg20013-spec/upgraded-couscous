@@ -16,7 +16,7 @@ jobs:
           gradle-version: 8.7
       - name: Build
         run: |
-          unzip -q 1.zip -d proj
+          unzip -q "1 (2).zip" -d proj
           cd proj
           gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
